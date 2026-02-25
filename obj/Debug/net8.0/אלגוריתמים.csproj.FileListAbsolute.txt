@@ -1,0 +1,14 @@
+C:\Users\user1\Desktop\אלגוריתמים\bin\Debug\net8.0\אלגוריתמים.exe
+C:\Users\user1\Desktop\אלגוריתמים\bin\Debug\net8.0\אלגוריתמים.deps.json
+C:\Users\user1\Desktop\אלגוריתמים\bin\Debug\net8.0\אלגוריתמים.runtimeconfig.json
+C:\Users\user1\Desktop\אלגוריתמים\bin\Debug\net8.0\אלגוריתמים.dll
+C:\Users\user1\Desktop\אלגוריתמים\bin\Debug\net8.0\אלגוריתמים.pdb
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.AssemblyInfo.cs
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.dll
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\refint\אלגוריתמים.dll
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.pdb
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\אלגוריתמים.genruntimeconfig.cache
+C:\Users\user1\Desktop\אלגוריתמים\obj\Debug\net8.0\ref\אלגוריתמים.dll
